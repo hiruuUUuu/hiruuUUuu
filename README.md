@@ -2,7 +2,7 @@
 
 Computer Science student at University of Chester<br>
 Internship experience as an intern developer and project management<br>
-Interested on AI Development and market research<br>
+Interested in AI Development, AI Modeling and Market Research<br>
 I make contents on social media and maintain a podcast name "You Know What" on [Apple Podcast](https://podcasts.apple.com/us/podcast/you-know-what/id1791884900) 
 
 
